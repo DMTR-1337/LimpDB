@@ -1,7 +1,7 @@
 #include "LimpDB.hpp"
 #include <sstream>
 #include <iostream>
-
+#include <mutex>
 /*Constructor loads data from disk and opens file for appending*/
 LimpDB::LimpDB(const std::string& filename)
 {
@@ -99,4 +99,5 @@ std::string LimpDB::keys()
     }
 
     return result;
+
 }
